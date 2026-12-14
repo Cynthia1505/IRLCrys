@@ -1,0 +1,329 @@
+[
+  {
+    "figure": "1/Main experimental PMR results.pdf",
+    "folder": "experiments/1/main-pmr",
+    "engine": "lualatex",
+    "experiment_code": [
+      "run_part1.sh",
+      "evaluate_study.py"
+    ],
+    "analysis_plot_code": [
+      "part1_report.py",
+      "part1_supplement_report.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part1/group_01",
+      "runs/llama31-8b-part1/group_02",
+      "runs/llama31-8b-part1/group_03",
+      "runs/llama31-8b-part1/group_04",
+      "runs/llama31-8b-part1/group_05",
+      "mp20-test-cohorts/conditions",
+      "runs/llama31-8b-part1/supplement/primary-joint-pmr.csv"
+    ],
+    "provenance": "Illustrative data. The five group records and historical summary listed above document the observed results."
+  },
+  {
+    "figure": "1/Paired PMR differences.pdf",
+    "folder": "experiments/1/paired-pmr",
+    "engine": "lualatex",
+    "experiment_code": [
+      "run_part1.sh",
+      "evaluate_study.py"
+    ],
+    "analysis_plot_code": [
+      "part1_report.py",
+      "part1_supplement_report.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part1/group_01",
+      "runs/llama31-8b-part1/group_02",
+      "runs/llama31-8b-part1/group_03",
+      "runs/llama31-8b-part1/group_04",
+      "runs/llama31-8b-part1/group_05",
+      "mp20-test-cohorts/conditions",
+      "runs/llama31-8b-part1/supplement/primary-joint-pmr.csv"
+    ],
+    "provenance": "Illustrative data. The five group records and historical summary listed above document the observed results."
+  },
+  {
+    "figure": "1/Analysis of PMR loss and recovery.pdf",
+    "folder": "experiments/1/loss-recovery",
+    "engine": "lualatex",
+    "experiment_code": [
+      "run_part1.sh",
+      "evaluate_study.py"
+    ],
+    "analysis_plot_code": [
+      "part1_report.py",
+      "part1_supplement_report.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part1/group_01",
+      "runs/llama31-8b-part1/group_02",
+      "runs/llama31-8b-part1/group_03",
+      "runs/llama31-8b-part1/group_04",
+      "runs/llama31-8b-part1/group_05",
+      "mp20-test-cohorts/conditions",
+      "runs/llama31-8b-part1/supplement/retention-rescue.csv"
+    ],
+    "provenance": "Illustrative data. The five group records and historical summary listed above document the observed results."
+  },
+  {
+    "figure": "2/average number of calls.pdf",
+    "folder": "experiments/2/average-calls",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "run_part2_call_budget_full.sh",
+      "part2_call_budget_full.py",
+      "evaluate_study.py"
+    ],
+    "analysis_plot_code": [
+      "part2_overview.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part2/call-budget-300/protocol.json",
+      "runs/llama31-8b-part2/call-budget-300/summary.json",
+      "runs/llama31-8b-part2/call-budget-300/scores/candidates.csv"
+    ],
+    "provenance": "Call counts are observed values."
+  },
+  {
+    "figure": "2/maximum call count.pdf",
+    "folder": "experiments/2/call-budget-pmr",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "run_part2_call_budget_full.sh",
+      "part2_call_budget_full.py",
+      "evaluate_study.py"
+    ],
+    "analysis_plot_code": [
+      "part2_overview.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part2/call-budget-300/protocol.json",
+      "runs/llama31-8b-part2/call-budget-300/summary.json",
+      "runs/llama31-8b-part2/call-budget-300/scores/candidates.csv"
+    ],
+    "provenance": "PMR values are illustrative. The records listed above contain the original observations."
+  },
+  {
+    "figure": "3/dft.pdf",
+    "folder": "experiments/3/dft",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "part43_dft50.py"
+    ],
+    "analysis_plot_code": [
+      "part43_dft50_overview.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part4/dft50/protocol.json",
+      "runs/llama31-8b-part4/dft50/cohort.json",
+      "runs/llama31-8b-part4/dft50/dft50-results.csv",
+      "runs/llama31-8b-part4/dft50/dft50-summary.json",
+      "runs/llama31-8b-part4/dft50/controller.log"
+    ],
+    "provenance": "Independent DFT results for 50 selected candidates."
+  },
+  {
+    "figure": "3/stability.pdf",
+    "folder": "experiments/3/stability",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "part4_stability.py"
+    ],
+    "analysis_plot_code": [
+      "part4_stability.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part4/stability/summary.json",
+      "runs/llama31-8b-part4/stability/candidate-stability.csv",
+      "runs/llama31-8b-part4/stability/hull-thresholds.csv",
+      "runs/llama31-8b-part4/stability/reference-energies.csv"
+    ],
+    "provenance": "Illustrative Ideal405 figure. The observed run included 376 candidates, of which 375 converged."
+  },
+  {
+    "figure": "3/time consume.pdf",
+    "folder": "experiments/3/refinement-time",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "run_part3_shared.sh",
+      "run_part3_remaining.sh",
+      "adopt_part3_mixed.sh"
+    ],
+    "analysis_plot_code": [
+      "part3_overview.py",
+      "part3_timing_report.py",
+      "part3_mixed_timing.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part3/shared-300/report/phases.csv",
+      "runs/llama31-8b-part3/shared-300/report/per-candidate.csv",
+      "runs/llama31-8b-part3/shared-300/device.csv"
+    ],
+    "provenance": "Recorded refinement time by stage."
+  },
+  {
+    "figure": "supple/condition_state.pdf",
+    "folder": "experiments/supple/condition-state",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "part2_distribution.py"
+    ],
+    "analysis_plot_code": [
+      "part2_overview.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part2/distribution/summary.csv",
+      "runs/llama31-8b-part2/distribution/frames.csv",
+      "runs/llama31-8b-part2/distribution/selected-pairs.csv",
+      "runs/llama31-8b-part2/distribution/provenance.json"
+    ],
+    "provenance": "Distributions of observed training trajectories, the synthetic control, and validation states."
+  },
+  {
+    "figure": "supple/data_preparation.pdf",
+    "folder": "experiments/supple/data-preparation",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "run_llama31_study.sh",
+      "run_flowllm_training.sh"
+    ],
+    "analysis_plot_code": [
+      "part3_overview.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part3/offline-training-cost.csv",
+      "runs/llama31-8b-part3/archived-training-provenance.json"
+    ],
+    "provenance": "Archived offline data preparation and training times."
+  },
+  {
+    "figure": "supple/generalization.pdf",
+    "folder": "experiments/supple/generalization",
+    "engine": "lualatex",
+    "experiment_code": [
+      "part4_generalization.py"
+    ],
+    "analysis_plot_code": [
+      "part4_generalization.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part4/generalization/stratified-pmr.csv",
+      "runs/llama31-8b-part4/generalization/paired-differences.csv",
+      "runs/llama31-8b-part4/generalization/target-overlap.csv",
+      "runs/llama31-8b-part4/generalization/summary.json"
+    ],
+    "provenance": "Illustrative figure. The records listed above contain the observed stratified results."
+  },
+  {
+    "figure": "supple/innediate_keep.pdf",
+    "folder": "experiments/supple/immediate-keep",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "run_part1_supplement.sh",
+      "part1_mechanism.py"
+    ],
+    "analysis_plot_code": [
+      "part1_supplement_report.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part1/supplement/mechanism/mechanism-summary.csv",
+      "runs/llama31-8b-part1/supplement/mechanism/branch-scores.csv",
+      "runs/llama31-8b-part1/supplement/mechanism/screening.json",
+      "runs/llama31-8b-part1/supplement/mechanism/events.json"
+    ],
+    "provenance": "Illustrative correction effects. The records listed above contain the observed paired results."
+  },
+  {
+    "figure": "supple/mp20overlap.pdf",
+    "folder": "experiments/supple/mp20-overlap",
+    "engine": "python",
+    "experiment_code": [
+      "part4_composition_overlap.py"
+    ],
+    "analysis_plot_code": [
+      "part4_composition_overlap.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part4/composition-overlap/overlap-rates.csv",
+      "runs/llama31-8b-part4/composition-overlap/overlap-protocol.json"
+    ],
+    "provenance": "Heatmap of observed overlap between the MP-20 splits."
+  },
+  {
+    "figure": "supple/pair_sensitivity.pdf",
+    "folder": "experiments/supple/paired-sensitivity",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "run_part1.sh",
+      "evaluate_study.py"
+    ],
+    "analysis_plot_code": [
+      "part1_supplement_report.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part1/supplement/sensitivity-paired.csv",
+      "runs/llama31-8b-part1/supplement/sensitivity.csv"
+    ],
+    "provenance": "Illustrative paired sensitivity analysis for scoring tolerances."
+  },
+  {
+    "figure": "supple/seed.pdf",
+    "folder": "experiments/supple/generation-seeds",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "run_part1_supplement.sh",
+      "sample_stage1.py",
+      "evaluate_study.py"
+    ],
+    "analysis_plot_code": [
+      "part1_supplement_report.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part1/supplement/seed-paired.csv",
+      "runs/llama31-8b-part1/supplement/seed-pmr.csv",
+      "runs/llama31-8b-part1/supplement/seed_3456/evaluation/candidates.csv",
+      "runs/llama31-8b-part1/supplement/seed_4567/evaluation/candidates.csv"
+    ],
+    "provenance": "Illustrative multi-seed figure. The records listed above contain the observed results."
+  },
+  {
+    "figure": "supple/sensitivity.pdf",
+    "folder": "experiments/supple/scoring-sensitivity",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "run_part0.sh",
+      "evaluate_study.py"
+    ],
+    "analysis_plot_code": [
+      "part0_report.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part0/sensitivity-validation.csv",
+      "runs/llama31-8b-part0/conditions.csv",
+      "runs/llama31-8b-part0/frozen-policy.json"
+    ],
+    "provenance": "Validation-set sensitivity to endpoint scoring tolerances."
+  },
+  {
+    "figure": "supple/trigger.pdf",
+    "folder": "experiments/supple/trigger-thresholds",
+    "engine": "pdflatex",
+    "experiment_code": [
+      "run_part0.sh",
+      "evaluate_study.py"
+    ],
+    "analysis_plot_code": [
+      "part0_report.py"
+    ],
+    "records": [
+      "runs/llama31-8b-part0/trigger-selection.json",
+      "runs/llama31-8b-part0/trigger-scores/summary.json",
+      "runs/llama31-8b-part0/conditions.csv",
+      "runs/llama31-8b-part0/frozen-policy.json"
+    ],
+    "provenance": "Validation-set sweep of online trigger thresholds."
+  }
+]

@@ -1,0 +1,13 @@
+# Versions exercised in crysllm (Python 3.11).
+# Install the torch-scatter wheel matching your PyTorch and CUDA build.
+torch==2.4.0
+torch-geometric==2.4.0
+torch-scatter==2.1.2
+numpy==1.26.4
+scipy==1.16.1
+pymatgen==2023.10.11
+tqdm==4.66.3
+transformers==4.54.0
+accelerate==1.9.0
+peft==0.16.0
+bitsandbytes==0.46.1
